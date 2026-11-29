@@ -786,17 +786,32 @@ button { font: inherit; }
 .member-profile .portrait { object-position: center 25%; }
 
 .portrait-default {
+  --avatar-background-top: #edf4ff;
+  --avatar-background-bottom: #dbe8f8;
+  --avatar-ink: #6687b2;
   display: block;
   position: relative;
   overflow: hidden;
-  background: #eff1f3;
+  background: linear-gradient(145deg, var(--avatar-background-top), var(--avatar-background-bottom));
+}
+
+.portrait-default-warm {
+  --avatar-background-top: #fff1e8;
+  --avatar-background-bottom: #f7d8c8;
+  --avatar-ink: #b96c4d;
+}
+
+.portrait-default-sage {
+  --avatar-background-top: #edf6f0;
+  --avatar-background-bottom: #d9eade;
+  --avatar-ink: #668f7b;
 }
 
 .portrait-default::before,
 .portrait-default::after {
   content: "";
   position: absolute;
-  background: #b3bac1;
+  background: var(--avatar-ink);
 }
 
 .portrait-default::before {

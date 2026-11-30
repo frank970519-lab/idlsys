@@ -758,6 +758,11 @@ button { font: inherit; }
 .profile-bio { max-width: 62ch; margin-top: .65rem; }
 .profile-actions { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; margin-top: .65rem; }
 
+.people-page {
+  --content-max: 96rem;
+  --gutter: clamp(1.25rem, 3vw, 4.5rem);
+}
+
 .section.member-section { padding-top: 0; }
 
 .member-section > .wrap {
@@ -769,7 +774,7 @@ button { font: inherit; }
 
 .member-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(2.4rem, 4vw, 3.5rem) clamp(1.4rem, 4vw, 2.8rem);
   margin: 1.35rem 0 0;
   padding: 0;
@@ -915,6 +920,10 @@ button { font: inherit; }
 .footer-inner p { font-weight: 700; }
 .footer-university { margin-left: .6rem; color: #ddd; font-weight: 400; }
 .site-footer .text-link { color: var(--paper); }
+
+@media (max-width: 75rem) {
+  .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 @media (max-width: 55rem) {
   .hero-heading { padding-bottom: 1rem; }

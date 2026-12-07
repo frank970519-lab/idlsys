@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=dated-news-ticker">
+  <link rel="stylesheet" href="styles.css?v=campus-news-scroll">
   <script defer src="site.js"></script>
-  <script type="module" src="news-ticker.js"></script>
+  <script type="module" src="news-ticker.js?v=list-scroll"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -57,9 +57,9 @@
             <a class="button button-outline" href="#news">View news</a>
           </div>
         </div>
-        <img class="hero-visual" src="assets/demos/indoor-digital-twin-hero.webp"
-             alt="An overhead indoor simulation with red movement paths and a point-cloud view of the same space."
-             width="960" height="520" fetchpriority="high">
+        <img class="hero-visual" src="assets/j03-campus-outline.webp"
+             alt="Line drawing of the University of Sydney’s J03 Electrical Engineering Building viewed from Cadigal Green."
+             width="1200" height="572" fetchpriority="high">
       </div>
     </section>
 
@@ -150,21 +150,22 @@
       <div class="wrap">
         <div class="news-heading">
           <h2 id="news-title">News</h2>
-          <div class="news-controls" role="group" aria-label="News controls" hidden>
-            <button type="button" id="news-playback" aria-controls="home-announcements">Pause</button>
-            <button type="button" id="news-next" aria-label="Next announcement" aria-controls="home-announcements">Next</button>
+          <button type="button" class="news-playback" aria-controls="home-announcements" hidden>Pause</button>
+        </div>
+        <div class="news-window">
+          <div class="news-track">
+            <ul class="announcements" id="home-announcements" role="list">
+              <li>
+                <time class="announcement-date" datetime="2026-12-07">7 December 2026</time>
+                <p>Three of our papers have been accepted to <strong>AAAI 2027</strong>. Congratulations to all the authors!</p>
+              </li>
+              <li>
+                <time class="announcement-date" datetime="2026-12-07">7 December 2026</time>
+                <p>We’re presenting our paper at <strong>NeurIPS 2026</strong>. Come by our poster on <time datetime="2026-12-09">9 December</time> and say hello!</p>
+              </li>
+            </ul>
           </div>
         </div>
-        <ul class="news-list announcements" id="home-announcements" role="list">
-          <li>
-            <time class="announcement-date" datetime="2026-12-07">7 December 2026</time>
-            <p>Three of our papers have been accepted to <strong>AAAI 2027</strong>. Congratulations to all the authors!</p>
-          </li>
-          <li>
-            <time class="announcement-date" datetime="2026-12-07">7 December 2026</time>
-            <p>We’re presenting our paper at <strong>NeurIPS 2026</strong>. Come by our poster on <time datetime="2026-12-09">9 December</time> and say hello!</p>
-          </li>
-        </ul>
       </div>
     </section>
 

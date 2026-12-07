@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="IISys, the Interdisciplinary Intelligent System Lab at the University of Sydney, builds computing systems for AI data, training and inference.">
+  <meta name="description" content="IISys at the University of Sydney researches distributed learning, efficient AI inference, industrial digital twins, robust robotics and secure IoT blockchain systems.">
   <meta name="theme-color" content="#ffffff">
   <title>IISys | Interdisciplinary Intelligent System Lab</title>
   <link rel="icon" href="assets/iisys-mark.png?v=sans-compact" type="image/png" sizes="96x96">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=iisys-sans-compact">
+  <link rel="stylesheet" href="styles.css?v=home-directions-5">
   <script defer src="site.js"></script>
 </head>
 <body id="top">
@@ -67,44 +67,53 @@
     <section class="section research-section" id="research" aria-labelledby="research-title">
       <div class="wrap">
         <h2 id="research-title">Research directions</h2>
-        <div class="research-grid">
-          <article class="theme" id="data">
-            <a class="theme-link" href="research/data/" aria-labelledby="data-title" aria-describedby="data-summary">
-              <figure class="theme-image theme-image-data">
-                <img src="assets/research-data.webp" alt="Simulated indoor environment with a coloured point cloud inset." width="509" height="288" loading="lazy" decoding="async">
-              </figure>
-              <div class="theme-content">
-                <h3 id="data-title">Data</h3>
-                <p id="data-summary">Digital twin platforms that generate high-quality AI training data for industry applications.</p>
-                <span class="text-link">Explore Data</span>
-              </div>
-            </a>
-          </article>
-          <article class="theme" id="training">
-            <a class="theme-link" href="research/training/" aria-labelledby="training-title" aria-describedby="training-summary">
-              <figure class="theme-image">
-                <img src="assets/research-training.webp" alt="Connected devices training models on separate local datasets in a decentralised network." width="509" height="339" loading="lazy" decoding="async">
-              </figure>
-              <div class="theme-content">
-                <h3 id="training-title">Training</h3>
-                <p id="training-summary">Decentralised systems for training AI models on large volumes of distributed, unlabelled data.</p>
-                <span class="text-link">Explore Training</span>
-              </div>
-            </a>
-          </article>
-          <article class="theme" id="inference">
-            <a class="theme-link" href="research/inference/" aria-labelledby="inference-title" aria-describedby="inference-summary">
-              <figure class="theme-image">
-                <img src="assets/research-inference.webp" alt="ITIF architecture showing how tenant models are integrated and inference requests are scheduled on a GPU." width="561" height="330" loading="lazy" decoding="async">
-              </figure>
-              <div class="theme-content">
-                <h3 id="inference-title">Inference</h3>
-                <p id="inference-summary">Multi-tenant inference systems and efficient parallel processing for running AI models on edge servers and mobile devices.</p>
-                <span class="text-link">Explore Inference</span>
-              </div>
-            </a>
-          </article>
-        </div>
+        <ul class="research-grid" role="list">
+          <li class="theme" id="training">
+            <figure class="theme-image theme-image-diagram">
+              <img src="assets/research-training.webp" alt="Diagram of connected devices in a decentralised learning network." width="509" height="339" loading="lazy" decoding="async">
+            </figure>
+            <div class="theme-content">
+              <h3 id="training-title">Distributed Learning System</h3>
+              <p id="training-summary">Devices train a shared model by exchanging updates while keeping their training data local.</p>
+            </div>
+          </li>
+          <li class="theme" id="inference">
+            <figure class="theme-image theme-image-diagram">
+              <img src="assets/research-inference.webp" alt="ITIF architecture for sharing GPU resources between AI models." width="561" height="330" loading="lazy" decoding="async">
+            </figure>
+            <div class="theme-content">
+              <h3 id="inference-title">Efficient AI Inference System</h3>
+              <p id="inference-summary">We study how to reduce response times when AI models share GPUs or run on edge devices.</p>
+            </div>
+          </li>
+          <li class="theme" id="data">
+            <figure class="theme-image">
+              <img src="assets/research-data.webp" alt="Simulated indoor environment with a coloured point cloud inset." width="509" height="288" loading="lazy" decoding="async">
+            </figure>
+            <div class="theme-content">
+              <h3 id="data-title">Industrial DT System</h3>
+              <p id="data-summary">Digital twins simulate industrial environments and generate sensor data for training and testing AI models.</p>
+            </div>
+          </li>
+          <li class="theme" id="robotics">
+            <figure class="theme-image">
+              <img src="assets/demos/robotic-arm.webp" alt="A robotic arm beside a tablet displaying its workspace." width="800" height="450" loading="lazy" decoding="async">
+            </figure>
+            <div class="theme-content">
+              <h3 id="robotics-title">Robust Robotic System</h3>
+              <p id="robotics-summary">We study how robots can use sensor feedback to complete tasks reliably as their surroundings change.</p>
+            </div>
+          </li>
+          <li class="theme" id="iot-blockchain">
+            <figure class="theme-image theme-image-gateway">
+              <img src="assets/cloud-edge-hardware.webp" alt="An edge gateway connected to rack-mounted network equipment." width="1440" height="1080" loading="lazy" decoding="async">
+            </figure>
+            <div class="theme-content">
+              <h3 id="iot-blockchain-title">Secure IoT Blockchain System</h3>
+              <p id="iot-blockchain-summary">We explore how connected devices can use blockchain to trace data and verify the integrity of shared records.</p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 

@@ -12,7 +12,7 @@
   <p><a id="destination" href="../#distributed-learning">Distributed Learning System on the Research page</a></p>
   <script>
     const fragment = location.hash.slice(1);
-    const paperIds = "denav fedil hiermo doml fl-survey".split(" ");
+    const paperIds = "denav hiermo doml fl-survey".split(" ");
     const destination = document.getElementById("destination");
     if (paperIds.includes(fragment.replace(/-title$/, ""))) destination.hash = fragment;
     location.replace(destination.href);

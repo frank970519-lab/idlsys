@@ -12,7 +12,7 @@
   <p><a id="destination" href="../#industrial-digital-twin">Industrial Digital Twin System on the Research page</a></p>
   <script>
     const fragment = location.hash.slice(1);
-    const paperIds = "mmradartwin posecompass deepwisim random-padding".split(" ");
+    const paperIds = "mmradartwin posecompass deepwisim".split(" ");
     const destination = document.getElementById("destination");
     if (paperIds.includes(fragment.replace(/-title$/, ""))) destination.hash = fragment;
     location.replace(destination.href);

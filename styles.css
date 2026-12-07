@@ -111,12 +111,10 @@ button { font: inherit; }
 .school-brand:hover { color: var(--ochre); }
 
 .brand {
-  color: var(--ochre);
-  font-size: 1.35rem;
-  font-weight: 700;
-  letter-spacing: -.025em;
-  white-space: nowrap;
+  width: 10.5rem;
 }
+
+.brand-logo { width: 100%; height: auto; }
 
 .site-nav {
   border-top: 1px solid var(--line);
@@ -947,7 +945,7 @@ button { font: inherit; }
   .header-brands { gap: .8rem; }
   .university-brand img { width: 6.6rem; }
   .school-brand { font-size: .78rem; }
-  .brand { font-size: 1.05rem; }
+  .brand { width: 8.4rem; }
   .nav-inner { flex-wrap: wrap; gap: 0 1.15rem; }
   .site-nav a { min-height: 2.75rem; }
   .menu-ready .menu-toggle {

@@ -1,6 +1,6 @@
-# iDLSys
+# IISys
 
-The website for the interdisciplinary Deep Learning System Lab in the School of Electrical and Computer Engineering at The University of Sydney.
+The website for the Interdisciplinary Intelligent System Lab in the School of Electrical and Computer Engineering at The University of Sydney.
 
 ## Preview locally
 

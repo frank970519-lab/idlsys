@@ -275,49 +275,91 @@ button { font: inherit; }
 .section { padding-block: clamp(3.35rem, 5.7vw, 5.25rem); }
 
 .research-grid {
-  --theme-gap: clamp(1rem, 2.35vw, 1.9rem);
-  --theme-width: calc((100% - 2 * var(--theme-gap)) / 3);
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--theme-gap);
-  margin: 1.9rem 0 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr;
+  gap: .625rem;
+  margin: clamp(1.25rem, 2vw, 1.9rem) 0 0;
   padding: 0;
   list-style: none;
 }
 
 .theme {
-  flex: 0 0 var(--theme-width);
+  display: grid;
+  grid-template-columns: clamp(3rem, 12vw, 5.75rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(.75rem, 1.8vw, 1.125rem);
   min-width: 0;
+  padding: clamp(.625rem, 1.25vw, .875rem);
   border: 1px solid var(--line);
   background: var(--surface);
 }
 
 .theme-image {
   width: 100%;
-  aspect-ratio: 2.1 / 1;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
-  border-bottom: 1px solid var(--line);
+  border: 1px solid var(--line);
   background: var(--paper);
 }
 
 .theme-image img { width: 100%; height: 100%; object-fit: cover; }
-.theme-image-diagram img { object-fit: contain; padding: .5rem; }
+.theme-image-diagram img { object-fit: contain; padding: .1875rem; }
 .theme-image-gateway img { object-position: 50% 68%; }
 
-.theme-content { padding: clamp(1rem, 1.6vw, 1.375rem); }
-
 .theme-content h3 {
-  font-size: clamp(1.18rem, 1.65vw, 1.4rem);
-  line-height: 1.28;
+  font-size: clamp(1.0625rem, 1.35vw, 1.2rem);
+  line-height: 1.25;
   letter-spacing: -.025em;
   text-wrap: balance;
 }
 
 .theme-content p {
-  margin-top: .55rem;
+  margin-top: .3rem;
   color: var(--muted);
-  line-height: 1.5;
+  line-height: 1.45;
+}
+
+@media (max-width: 30rem) {
+  .theme {
+    grid-template-columns: minmax(0, 1fr) 2.75rem;
+    grid-template-areas: "title thumbnail" "summary summary";
+    align-content: start;
+    gap: .375rem .625rem;
+  }
+  .theme-image { grid-area: thumbnail; }
+  .theme-content { display: contents; }
+  .theme-content h3 { grid-area: title; }
+  .theme-content p { grid-area: summary; margin-top: 0; }
+}
+
+@media (min-width: 64rem) {
+  .research-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-auto-rows: auto;
+    gap: 0 clamp(.625rem, 1.15vw, 1rem);
+  }
+  .theme {
+    grid-row: span 3;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: subgrid;
+    align-items: stretch;
+    gap: 0;
+    padding: 0;
+  }
+  .theme-image {
+    aspect-ratio: 2.1 / 1;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .theme-image-diagram img { padding: .375rem; }
+  .theme-content {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    padding: .8125rem clamp(.75rem, 1vw, 1rem) 1rem;
+  }
+  .theme-content p { margin-top: .45rem; }
 }
 
 .demos-section { border-top: 1px solid var(--line); }
@@ -913,10 +955,6 @@ button { font: inherit; }
   .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-@media (max-width: 64rem) {
-  .research-grid { --theme-width: calc((100% - var(--theme-gap)) / 2); }
-}
-
 @media (max-width: 55rem) {
   .hero-heading { padding-bottom: 1rem; }
   .hero-split { grid-template-columns: minmax(0, 1fr); }
@@ -993,23 +1031,6 @@ button { font: inherit; }
 }
 
 @media (max-width: 41rem) {
-  .research-grid {
-    --theme-width: 100%;
-    gap: .875rem;
-    margin-top: 1.5rem;
-  }
-  .theme {
-    display: grid;
-    grid-template-columns: clamp(4.25rem, 18vw, 6.25rem) minmax(0, 1fr);
-    align-items: start;
-    gap: clamp(.75rem, 3vw, 1.1rem);
-    padding: clamp(.75rem, 2.75vw, 1rem);
-  }
-  .theme-image { aspect-ratio: 1; border: 1px solid var(--line); }
-  .theme-image-diagram img { padding: .125rem; }
-  .theme-content { padding: 0; }
-  .theme-content h3 { font-size: 1.125rem; }
-  .theme-content p { margin-top: .35rem; }
   .demo-grid { grid-template-columns: 1fr; margin-top: 1.5rem; }
   .member-grid { grid-template-columns: minmax(0, 1fr); }
   .visit-grid, .campus-map { grid-template-columns: minmax(0, 1fr); }

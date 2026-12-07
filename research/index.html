@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=research-paper-figures">
+  <link rel="stylesheet" href="../styles.css?v=research-title-links">
   <script defer src="../site.js"></script>
 </head>
 <body id="top">
@@ -68,95 +68,59 @@
           <p>Many devices and organisations hold data they cannot pool. We study how they can train models together, route updates between peers, and cope with differences in their local data.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Distributed Learning System selected publications">
-          <li id="denav">
-            <article class="research-paper" aria-labelledby="denav-title">
-              <p class="paper-venue">Machine Learning · 2026</p>
-              <h3 id="denav-title">DeNAV: Decentralized Self-Supervised Learning with a Training Navigator</h3>
-              <p class="paper-description">DeNAV trains models across peers that keep their own unlabelled data. Its navigator selects the next client for each lightweight model, and its aggregation procedure accounts for how recently each model was updated. This lets several models train across the network without central coordination.</p>
+          <li id="distributed-ssl-robustness">
+            <article class="research-paper" aria-labelledby="distributed-ssl-robustness-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Xuanyu Chen"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Nan Yang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Shuai Wang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Dong Yuan"></span>
+              <p class="paper-venue"><abbr title="The Fourteenth International Conference on Learning Representations">ICLR 2026</abbr> · arXiv <time itemprop="datePublished" datetime="2026-07-02">2 July 2026</time></p>
+              <h3 id="distributed-ssl-robustness-title" itemprop="headline"><a href="https://arxiv.org/abs/2607.02447" target="_blank" rel="noopener">Understanding the Robustness of Distributed Self-Supervised Learning Frameworks Against Non-IID Data</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/xuanyu-chen.webp" alt="Xuanyu Chen" title="Xuanyu Chen" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
+              <p class="paper-description">When clients hold different kinds of unlabelled data, masked image modelling is more robust than contrastive learning in the settings studied. In decentralised training, connecting each client to more peers also helps preserve accuracy.</p>
               <figure class="paper-figure">
-                <img src="../assets/papers/denav.webp" alt="DeNAV peer-to-peer model routing, local training and aggregation." width="685" height="384" loading="lazy" decoding="async">
-                <figcaption class="paper-credit">
-                  <details>
-                    <summary>Image credit</summary>
-                    <p>Image from <a href="https://link.springer.com/article/10.1007/s10994-025-06965-0#Fig2">DeNAV, Figure 2</a>, by Xuanyu Chen, Nan Yang, Charles Z. Liu and Dong Yuan. <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Converted to WebP.</p>
-                  </details>
-                </figcaption>
+                <img src="../assets/papers/distributed-ssl-robustness.png" alt="CIFAR-100 with a ViT backbone. Under label skew, accuracy falls 5.11 percentage points for SimSiam and 1.09 for MAE. Under feature skew, it falls 5.53 and 0.44 points respectively." width="1044" height="585" loading="lazy" decoding="async">
+                <figcaption class="paper-credit">Data from Chen et al., Table 1.</figcaption>
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/xuanyu-chen.webp" alt="Xuanyu Chen" title="Xuanyu Chen" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://link.springer.com/article/10.1007/s10994-025-06965-0" target="_blank" rel="noopener">Paper</a>
-                  <a href="https://link.springer.com/article/10.1007/s10994-025-06965-0#Abs1" target="_blank" rel="noopener">Abstract</a>
-                  <details>
-                    <summary>BibTeX</summary>
-                    <pre><code>@article{chen2026denav,
-  title = {{DeNAV: Decentralized Self-Supervised Learning with a Training Navigator}},
-  author = {Xuanyu Chen and Nan Yang and Charles Z. Liu and Dong Yuan},
-  year = {2026},
-  journal = {Machine Learning},
-  volume = {115},
-  pages = {82},
-  doi = {10.1007/s10994-025-06965-0}
-}</code></pre>
-                  </details>
-                </div>
-              </footer>
             </article>
           </li>
           <li id="fl-survey">
             <article class="research-paper" aria-labelledby="fl-survey-title">
               <p class="paper-venue">IEEE Transactions on Neural Networks and Learning Systems · 2025</p>
-              <h3 id="fl-survey-title">Threats and Defenses in the Federated Learning Life Cycle: A Comprehensive Survey and Challenges</h3>
+              <h3 id="fl-survey-title"><a href="https://doi.org/10.1109/TNNLS.2025.3563537" target="_blank" rel="noopener">Threats and Defenses in the Federated Learning Life Cycle: A Comprehensive Survey and Challenges</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">This survey traces privacy and reliability risks across the federated learning life cycle, from participant selection and local training to aggregation and deployment. It compares defensive approaches, discusses the trade-offs that affect their practical use, and identifies open questions for reliable federated learning services.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/fl-survey.webp" alt="Stages and participants in the federated learning life cycle." width="850" height="453" loading="lazy" decoding="async">
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://doi.org/10.1109/TNNLS.2025.3563537" target="_blank" rel="noopener">Paper</a>
-                  <a href="https://pubmed.ncbi.nlm.nih.gov/40372861/" target="_blank" rel="noopener">Abstract</a>
-                  <details>
-                    <summary>BibTeX</summary>
-                    <pre><code>@article{li2025federatedlifecycle,
-  title = {{Threats and Defenses in the Federated Learning Life Cycle: A Comprehensive Survey and Challenges}},
-  author = {Yanli Li and Zhongliang Guo and Nan Yang and Huaming Chen and Dong Yuan and Weiping Ding},
-  year = {2025},
-  journal = {IEEE Transactions on Neural Networks and Learning Systems},
-  volume = {36},
-  number = {9},
-  pages = {15643--15663},
-  doi = {10.1109/TNNLS.2025.3563537}
-}</code></pre>
-                  </details>
-                </div>
-              </footer>
             </article>
           </li>
-          <li id="hiermo">
-            <article class="research-paper" aria-labelledby="hiermo-title">
-              <p class="paper-venue">IEEE Transactions on Parallel and Distributed Systems · 2023</p>
-              <h3 id="hiermo-title">Hierarchical Federated Learning With Momentum Acceleration in Multi-Tier Networks</h3>
-              <p class="paper-description">HierMo adds momentum at the worker, edge and cloud tiers of a federated system. The study also examines how often to aggregate models at each tier when training time is limited.</p>
+          <li id="domain-conditioned-class-imbalance">
+            <article class="research-paper" aria-labelledby="domain-conditioned-class-imbalance-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yongkun Deng"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Nan Yang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Xiatong Guo"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Zhiyong Wang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Dong Yuan"></span>
+              <p class="paper-venue"><abbr title="The Fortieth Annual Conference on Neural Information Processing Systems">NeurIPS 2026</abbr> · <time itemprop="datePublished" datetime="2026-09-25">25 September 2026</time></p>
+              <h3 id="domain-conditioned-class-imbalance-title" itemprop="headline"><a href="../assets/papers/domain-conditioned-class-imbalance-poster.webp" title="View the conference poster" type="image/webp" target="_blank" rel="noopener">Domain-Conditioned Class Imbalance: Rethinking Class Balance in Multi-Domain Learning</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/yongkun-deng.webp" alt="Yongkun Deng" title="Yongkun Deng" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
+              <p class="paper-description">A dataset can have equal class totals while individual domains remain skewed. HyperIDAC estimates which domains each image resembles and uses a hypernetwork to generate a classifier for that image.</p>
               <figure class="paper-figure">
-                <img src="../assets/papers/hiermo.webp" alt="Two-tier federated training compared with three-tier training, where edge nodes aggregate updates from nearby workers before sending them to the cloud." width="1383" height="746" loading="lazy" decoding="async">
+                <img src="../assets/papers/domain-conditioned-class-imbalance-poster.webp" alt="NeurIPS poster explaining domain-conditioned class imbalance, the HyperIDAC classifier and its evaluation across four benchmarks." width="1440" height="925" loading="lazy" decoding="async">
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://doi.org/10.1109/TPDS.2023.3294688" target="_blank" rel="noopener">Paper</a>
-                </div>
-              </footer>
             </article>
           </li>
         </ul>
@@ -171,89 +135,51 @@
           <li id="agentserve">
             <article class="research-paper" aria-labelledby="agentserve-title">
               <p class="paper-venue">IEEE Transactions on Computers · 2026</p>
-              <h3 id="agentserve-title">AgentServe: Algorithm-System Co-Design for Efficient Agentic AI Serving on a Consumer-Grade GPU</h3>
+              <h3 id="agentserve-title"><a href="https://doi.org/10.1109/TC.2026.3745924" target="_blank" rel="noopener">AgentServe: Algorithm-System Co-Design for Efficient Agentic AI Serving on a Consumer-Grade GPU</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">AgentServe runs concurrent language-model agents on a single consumer GPU. It schedules prompt processing separately from token generation and reserves GPU resources for latency-sensitive decoding. The design aims to keep token delivery responsive while several agents share the same hardware.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/agentserve.webp" alt="AgentServe architecture showing application, orchestration and execution layers on a shared GPU." width="1175" height="576" loading="lazy" decoding="async">
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://doi.org/10.1109/TC.2026.3745924" target="_blank" rel="noopener">Paper</a>
-                  <a href="https://arxiv.org/abs/2603.10342" target="_blank" rel="noopener">Abstract</a>
-                  <details>
-                    <summary>BibTeX</summary>
-                    <pre><code>@article{zhang2026agentserve,
-  title = {{AgentServe: Algorithm-System Co-Design for Efficient Agentic AI Serving on a Consumer-Grade GPU}},
-  author = {Yuning Zhang and Yan Yan and Nan Yang and Dong Yuan},
-  year = {2026},
-  journal = {IEEE Transactions on Computers},
-  doi = {10.1109/TC.2026.3745924}
-}</code></pre>
-                  </details>
-                </div>
-              </footer>
             </article>
           </li>
           <li id="duoserve">
             <article class="research-paper" aria-labelledby="duoserve-title">
               <p class="paper-venue">arXiv preprint, revised · 2026</p>
-              <h3 id="duoserve-title">DuoServe-MoE: Dual-Phase Expert Prefetch and Caching for LLM Inference QoS Assurance</h3>
+              <h3 id="duoserve-title"><a href="https://arxiv.org/pdf/2509.07379v2" target="_blank" rel="noopener">DuoServe-MoE: Dual-Phase Expert Prefetch and Caching for LLM Inference QoS Assurance</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">DuoServe-MoE uses different expert-loading strategies for the two phases of language-model inference. During prompt processing it overlaps weight transfers with computation. During token generation it predicts which experts will be needed next so it can load them ahead of time within a limited GPU memory budget.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/duoserve.webp" alt="DuoServe-MoE system overview showing separate prefill and decode scheduling paths." width="1000" height="669" loading="lazy" decoding="async">
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://arxiv.org/pdf/2509.07379v2" target="_blank" rel="noopener">Paper</a>
-                  <a href="https://arxiv.org/abs/2509.07379v2" target="_blank" rel="noopener">Abstract</a>
-                  <details>
-                    <summary>BibTeX</summary>
-                    <pre><code>@misc{zhang2026duoserve,
-  title = {{DuoServe-MoE: Dual-Phase Expert Prefetch and Caching for LLM Inference QoS Assurance}},
-  author = {Yuning Zhang and Grant Pinkert and Nan Yang and Yanli Li and Dong Yuan},
-  year = {2026},
-  eprint = {2509.07379v2},
-  archivePrefix = {arXiv}
-}</code></pre>
-                  </details>
-                </div>
-              </footer>
             </article>
           </li>
           <li id="horizonserve">
             <article class="research-paper" aria-labelledby="horizonserve-title">
               <p class="paper-venue">arXiv preprint · 2026</p>
-              <h3 id="horizonserve-title">HorizonServe: Coordinating Request Scheduling with GPU Sharing for Omni-Model Serving</h3>
+              <h3 id="horizonserve-title"><a href="https://arxiv.org/abs/2608.01785" target="_blank" rel="noopener">HorizonServe: Coordinating Request Scheduling with GPU Sharing for Omni-Model Serving</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">Text, speech and image requests can share an initial model stage and then take different paths. HorizonServe coordinates admission to the shared stage and GPU allocation across stages so requests with different response-time targets can run on one GPU.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/horizonserve-fig5.png" alt="HorizonServe system overview showing the request profiler, joint scheduler and GPU runtime with feedback from downstream stages." width="2417" height="1253" loading="lazy" decoding="async">
-                <figcaption class="paper-credit">
-                  <details>
-                    <summary>Image credit</summary>
-                    <p>Fig. 5 · Zhang and Yuan, arXiv 2026 · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a></p>
-                  </details>
+                <figcaption class="paper-credit" itemscope itemtype="https://schema.org/ImageObject">
+                  <meta itemprop="url" content="https://arxiv.org/abs/2608.01785">
+                  <meta itemprop="license" content="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+                  Fig. 5 · Zhang and Yuan, arXiv 2026 · CC BY-NC-ND 4.0
                 </figcaption>
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://arxiv.org/abs/2608.01785" target="_blank" rel="noopener">Paper</a>
-                </div>
-              </footer>
             </article>
           </li>
         </ul>
@@ -268,51 +194,30 @@
           <li id="mmradartwin">
             <article class="research-paper" aria-labelledby="mmradartwin-title">
               <p class="paper-venue">arXiv preprint · 2026</p>
-              <h3 id="mmradartwin-title">mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar</h3>
+              <h3 id="mmradartwin-title"><a href="https://arxiv.org/pdf/2607.28108" target="_blank" rel="noopener">mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/chenghao-zhang.webp" alt="Chenghao Zhang" title="Chenghao Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">mmRadarTwin connects real radar measurements with an Unreal Engine simulation through a common signal processing interface. It records the simulated propagation paths behind individual returns, allowing researchers to diagnose differences between measured and simulated responses and generate controlled data for indoor sensing.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/mmradartwin.webp" alt="mmRadarTwin system overview connecting real-world capture, simulation and signal comparison." width="1200" height="519" loading="lazy" decoding="async">
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/chenghao-zhang.webp" alt="Chenghao Zhang" title="Chenghao Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://arxiv.org/pdf/2607.28108" target="_blank" rel="noopener">Paper</a>
-                  <a href="https://arxiv.org/abs/2607.28108" target="_blank" rel="noopener">Abstract</a>
-                  <details>
-                    <summary>BibTeX</summary>
-                    <pre><code>@misc{zhou2026mmradartwin,
-  title = {{mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar}},
-  author = {Jianyi Zhou and Chenghao Zhang and Yanli Li and Dong Yuan},
-  year = {2026},
-  eprint = {2607.28108},
-  archivePrefix = {arXiv}
-}</code></pre>
-                  </details>
-                </div>
-              </footer>
             </article>
           </li>
           <li id="deepwisim">
             <article class="research-paper" aria-labelledby="deepwisim-title">
               <p class="paper-venue">ACM SIGCOMM Posters and Demos · 2022</p>
-              <h3 id="deepwisim-title">DeepWiSim: A Wireless Signal Simulator for Automatic Deep Learning</h3>
+              <h3 id="deepwisim-title"><a href="https://doi.org/10.1145/3546037.3546049" target="_blank" rel="noopener">DeepWiSim: A Wireless Signal Simulator for Automatic Deep Learning</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/zhongzheng-lai.webp" alt="Zhongzheng Lai" title="Zhongzheng Lai" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">DeepWiSim uses ray tracing in Unreal Engine to produce wireless measurements from changing 3D scenes. A connected learning service consumes those measurements for model training and evaluation. The demonstration uses the workflow for trajectory forecasting.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/deepwisim-fig1.jpg" alt="DeepWiSim architecture linking the Unreal Engine wireless simulator and a Python deep learning service over UDP." width="1023" height="446" loading="lazy" decoding="async">
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/zhongzheng-lai.webp" alt="Zhongzheng Lai" title="Zhongzheng Lai" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://doi.org/10.1145/3546037.3546049" target="_blank" rel="noopener">Paper</a>
-                </div>
-              </footer>
             </article>
           </li>
           <!-- Selected paper 3: replace this reserved item with a publication. -->
@@ -329,58 +234,36 @@
           <li id="wa-specdec">
             <article class="research-paper" aria-labelledby="wa-specdec-title">
               <p class="paper-venue">arXiv preprint · 2026</p>
-              <h3 id="wa-specdec-title">WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models</h3>
+              <h3 id="wa-specdec-title"><a href="https://arxiv.org/abs/2608.08725" target="_blank" rel="noopener">WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/zikang-wen.webp" alt="Zikang Wen" title="Zikang Wen" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">WA-SpecDec adds scene information to the visual embeddings before initial model processing. The draft and target models share the resulting visual context when proposing and verifying action tokens for robot control.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/wa-specdec-fig2.webp" alt="WA-SpecDec architecture showing the world-aware bias module, target and draft model, and acceptance of action tokens." width="1800" height="976" loading="lazy" decoding="async">
-                <figcaption class="paper-credit">
-                  <details>
-                    <summary>Image credit</summary>
-                    <p>Fig. 2 · Wen et al., arXiv 2026 · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></p>
-                  </details>
+                <figcaption class="paper-credit" itemscope itemtype="https://schema.org/ImageObject">
+                  <meta itemprop="url" content="https://arxiv.org/abs/2608.08725">
+                  <meta itemprop="license" content="https://creativecommons.org/licenses/by/4.0/">
+                  Fig. 2 · Wen et al., arXiv 2026 · CC BY 4.0
                 </figcaption>
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/zikang-wen.webp" alt="Zikang Wen" title="Zikang Wen" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/yuning-zhang.webp" alt="Yuning Zhang" title="Yuning Zhang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://arxiv.org/abs/2608.08725" target="_blank" rel="noopener">Paper</a>
-                </div>
-              </footer>
             </article>
           </li>
           <li id="posecompass">
             <article class="research-paper" aria-labelledby="posecompass-title">
               <p class="paper-venue">arXiv preprint · 2026</p>
-              <h3 id="posecompass-title">PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization</h3>
+              <h3 id="posecompass-title"><a href="https://arxiv.org/pdf/2605.12144" target="_blank" rel="noopener">PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">PoseCompass ranks candidate camera viewpoints by localisation difficulty, novelty of coverage and rendering quality. It generates the selected views with 3D Gaussian Splatting and combines them with real images to fine-tune a pose regressor. The study evaluates whether a smaller, better chosen set of synthetic views can make localisation models faster to adapt.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/posecompass-fig2.webp" alt="PoseCompass pipeline from candidate generation and value-based ranking to 3D Gaussian Splatting and pose-regressor fine-tuning." width="2160" height="1207" loading="lazy" decoding="async">
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/yanli-li.webp" alt="Yanli Li" title="Yanli Li" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://arxiv.org/pdf/2605.12144" target="_blank" rel="noopener">Paper</a>
-                  <a href="https://arxiv.org/abs/2605.12144" target="_blank" rel="noopener">Abstract</a>
-                  <details>
-                    <summary>BibTeX</summary>
-                    <pre><code>@misc{zhou2026posecompass,
-  title = {{PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization}},
-  author = {Yanan Zhou and Zhaoyan Qian and Yanli Li and Nan Yang and Zhongliang Guo and Dong Yuan},
-  year = {2026},
-  eprint = {2605.12144},
-  archivePrefix = {arXiv}
-}</code></pre>
-                  </details>
-                </div>
-              </footer>
             </article>
           </li>
           <!-- Selected paper 3: replace this reserved item with a publication. -->
@@ -397,26 +280,20 @@
           <li id="doml">
             <article class="research-paper" aria-labelledby="doml-title">
               <p class="paper-venue">Applied Sciences · 2023</p>
-              <h3 id="doml-title">Distributed Online Multi-Label Learning with Privacy Protection in Internet of Things</h3>
+              <h3 id="doml-title"><a href="https://doi.org/10.3390/app13042713" target="_blank" rel="noopener">Distributed Online Multi-Label Learning with Privacy Protection in Internet of Things</a></h3>
+              <ul class="paper-members" role="list" aria-label="IISys co-authors">
+                <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
+                <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
+              </ul>
               <p class="paper-description">This method trains multi-label classifiers across connected IoT devices as new observations arrive. Each device updates its model using local data and information from neighbours, keeping its raw observations on the device.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/doml.webp" alt="An IoT network with locally held data, and the graph representation of the connections between its devices." width="1552" height="968" loading="lazy" decoding="async">
-                <figcaption class="paper-credit">
-                  <details>
-                    <summary>Image credit</summary>
-                    <p><a href="https://www.mdpi.com/2076-3417/13/4/2713#applsci-13-02713-f001">Original figure</a> by Fan Huang, Nan Yang, Huaming Chen, Wei Bao, Dong Yuan. <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Converted to WebP.</p>
-                  </details>
+                <figcaption class="paper-credit" itemscope itemtype="https://schema.org/ImageObject">
+                  <meta itemprop="url" content="https://www.mdpi.com/2076-3417/13/4/2713#applsci-13-02713-f001">
+                  <meta itemprop="license" content="https://creativecommons.org/licenses/by/4.0/">
+                  <span title="Fan Huang, Nan Yang, Huaming Chen, Wei Bao and Dong Yuan">Fig. 1 · Huang et al.</span> · CC BY 4.0 · Converted to WebP.
                 </figcaption>
               </figure>
-              <footer class="paper-footer">
-                <ul class="paper-members" role="list" aria-label="IISys co-authors">
-                  <li><img src="../assets/nan-yang.webp" alt="Nan Yang" title="Nan Yang" width="28" height="28" loading="lazy" decoding="async"></li>
-                  <li><img src="../assets/dong-yuan.webp" alt="Dong Yuan" title="Dong Yuan" width="28" height="28" loading="lazy" decoding="async"></li>
-                </ul>
-                <div class="paper-resources">
-                  <a href="https://doi.org/10.3390/app13042713" target="_blank" rel="noopener">Paper</a>
-                </div>
-              </footer>
             </article>
           </li>
           <!-- Selected paper 2: replace this reserved item with a publication. -->

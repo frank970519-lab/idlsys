@@ -9,13 +9,13 @@ function initialiseNewsTicker() {
   let paused = reducedMotion.matches;
   let inView = !("IntersectionObserver" in window);
 
-  // The original list sets the window height. Its decorative copy follows directly below it.
+  // Leave one full window between the two lists so the last announcement can clear.
   const repeat = list.cloneNode(true);
   repeat.removeAttribute("id");
   repeat.setAttribute("aria-hidden", "true");
   repeat.inert = true;
   track.append(repeat);
-  track.style.setProperty("--news-duration", list.children.length * 8 + "s");
+  track.style.setProperty("--news-duration", list.children.length * 11 + "s");
 
   function updatePlayback() {
     track.classList.toggle("is-looping", !paused);

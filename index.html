@@ -10,8 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=homepage-text-banner">
+  <link rel="stylesheet" href="styles.css?v=dated-news-ticker">
   <script defer src="site.js"></script>
+  <script type="module" src="news-ticker.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,7 +38,7 @@
       <div class="wrap nav-inner">
         <a href="./" aria-current="page">Home</a>
         <a href="research/">Research</a>
-        <a href="news/">News</a>
+        <a href="publications/">Publications</a>
         <a href="people/">People</a>
         <a href="contact/">Contact</a>
       </div>
@@ -47,13 +48,18 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <p class="affiliation">The University of Sydney</p>
-        <h1 id="hero-title">Interdisciplinary Intelligent System Lab</h1>
-        <p class="hero-intro">We study how AI models learn across devices, run on shared hardware and use sensor data in connected machines.</p>
-        <div class="hero-actions">
-          <a class="button" href="research/">Explore our research</a>
-          <a class="button button-outline" href="news/">View news</a>
+        <div class="hero-copy">
+          <p class="affiliation">The University of Sydney</p>
+          <h1 id="hero-title">Interdisciplinary Intelligent System Lab</h1>
+          <p class="hero-intro">We study how AI models learn across devices, run on shared hardware and use sensor data in connected machines.</p>
+          <div class="hero-actions">
+            <a class="button" href="research/">Explore our research</a>
+            <a class="button button-outline" href="#news">View news</a>
+          </div>
         </div>
+        <img class="hero-visual" src="assets/demos/indoor-digital-twin-hero.webp"
+             alt="An overhead indoor simulation with red movement paths and a point-cloud view of the same space."
+             width="960" height="520" fetchpriority="high">
       </div>
     </section>
 
@@ -144,32 +150,19 @@
       <div class="wrap">
         <div class="news-heading">
           <h2 id="news-title">News</h2>
-          <a class="text-link" href="news/">All news</a>
+          <div class="news-controls" role="group" aria-label="News controls" hidden>
+            <button type="button" id="news-playback" aria-controls="home-announcements">Pause</button>
+            <button type="button" id="news-next" aria-label="Next announcement" aria-controls="home-announcements">Next</button>
+          </div>
         </div>
-        <ul class="news-list">
+        <ul class="news-list announcements" id="home-announcements" role="list">
           <li>
-            <a class="news-item" href="https://doi.org/10.1109/TC.2026.3745924">
-              <span class="news-thumbnail">
-                <img src="assets/news/ieee-transactions-on-computers.webp" alt="Cover of IEEE Transactions on Computers" width="113" height="154" decoding="async">
-              </span>
-              <div>
-                <span class="news-date"><time datetime="2026-10">October 2026</time></span>
-                <h3>AgentServe published in IEEE Transactions on Computers</h3>
-                <p>AgentServe gives prompt processing and token generation separate GPU resources. It helps multiple language-model agents share a consumer GPU while keeping token delivery responsive.</p>
-              </div>
-            </a>
+            <time class="announcement-date" datetime="2026-12-07">7 December 2026</time>
+            <p>Three of our papers have been accepted to <strong>AAAI 2027</strong>. Congratulations to all the authors!</p>
           </li>
           <li>
-            <a class="news-item" href="https://doi.org/10.1109/TETCI.2026.3670926">
-              <span class="news-thumbnail">
-                <img src="assets/news/ieee-tetci.webp" alt="Cover of IEEE Transactions on Emerging Topics in Computational Intelligence" width="370" height="492" loading="lazy" decoding="async">
-              </span>
-              <div>
-                <span class="news-date"><time datetime="2026-10">October 2026</time></span>
-                <h3>FedFAF published in IEEE Transactions on Emerging Topics in Computational Intelligence</h3>
-                <p>FedFAF aligns features across healthcare institutions and uses Fisher information to reduce the impact of differential privacy noise during training.</p>
-              </div>
-            </a>
+            <time class="announcement-date" datetime="2026-12-07">7 December 2026</time>
+            <p>We’re presenting our paper at <strong>NeurIPS 2026</strong>. Come by our poster on <time datetime="2026-12-09">9 December</time> and say hello!</p>
           </li>
         </ul>
       </div>

@@ -304,8 +304,6 @@ button { font: inherit; }
 }
 
 .theme-image img { width: 100%; height: 100%; object-fit: cover; }
-.theme-image-diagram img { object-fit: contain; padding: .1875rem; }
-.theme-image-gateway img { object-position: 50% 68%; }
 
 .theme-content h3 {
   font-size: clamp(1.0625rem, 1.35vw, 1.2rem);
@@ -352,7 +350,6 @@ button { font: inherit; }
     border: 0;
     border-bottom: 1px solid var(--line);
   }
-  .theme-image-diagram img { padding: .375rem; }
   .theme-content {
     display: grid;
     grid-row: span 2;

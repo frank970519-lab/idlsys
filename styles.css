@@ -359,6 +359,14 @@ button { font: inherit; }
   .theme-content p { margin-top: .45rem; }
 }
 
+@media (min-width: 64rem) and (max-width: 69rem) {
+  #data-title {
+    font-size: 1rem;
+    letter-spacing: -.04em;
+    white-space: nowrap;
+  }
+}
+
 .demos-section { border-top: 1px solid var(--line); }
 
 .demo-grid {

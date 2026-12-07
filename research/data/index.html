@@ -3,170 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Digital twin platforms that generate high-quality AI training data for industry applications.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Data | IISys</title>
-  <link rel="icon" href="../../assets/iisys-mark.png?v=sans-compact" type="image/png" sizes="96x96">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=iisys-sans-compact">
-  <script defer src="../../site.js"></script>
+  <meta name="robots" content="noindex">
+  <title>Industrial Digital Twin System | IISys</title>
+  <link rel="canonical" href="../">
+  <noscript><meta http-equiv="refresh" content="0;url=../#industrial-digital-twin"></noscript>
 </head>
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="../../" aria-label="IISys home"><img class="brand-logo" src="../../assets/iisys-logo.png?v=sans-compact" alt="IISys" width="1000" height="486"></a>
-      <div class="header-brands">
-        <a class="university-brand" href="https://www.sydney.edu.au/">
-          <img src="https://wptheme.sydney.edu.au/assets/img/UoS_logo.svg" alt="The University of Sydney" width="233" height="80" referrerpolicy="no-referrer">
-        </a>
-        <a class="school-brand" href="https://www.sydney.edu.au/engineering/schools/school-of-electrical-and-computer-engineering.html">
-          <strong>ECE</strong>
-          <span>School of Electrical and Computer Engineering</span>
-        </a>
-      </div>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-icon" aria-hidden="true"></span>
-        <span>Menu</span>
-      </button>
-    </div>
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <div class="wrap nav-inner">
-        <a href="../../">Home</a>
-        <a href="../../research/" aria-current="true">Research</a>
-        <a href="../../news/">News</a>
-        <a href="../../people/">People</a>
-        <a href="../../contact/">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main">
-    <nav class="direction-nav" aria-label="Research directions">
-      <div class="wrap direction-nav-inner">
-        <a href="../../research/data/" aria-current="page">Data</a>
-        <a href="../../research/training/">Training</a>
-        <a href="../../research/inference/">Inference</a>
-      </div>
-    </nav>
-    <section class="page-banner" aria-labelledby="page-title">
-      <div class="wrap page-banner-inner">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="../../research/">Research</a><span aria-hidden="true">/</span><span aria-current="page">Data</span>
-        </nav>
-        <h1 id="page-title">Data</h1>
-        <p class="page-lead">Digital twins and synthetic data for industry applications.</p>
-        <p class="page-intro">We build digital twins that reproduce aspects of real environments so researchers can collect training data and test AI systems under controlled conditions. Our work uses measured wireless signals and scene geometry to calibrate simulations, and studies which synthetic views are most useful for training.</p>
-      </div>
-    </section>
-
-    <section class="section" id="publications" aria-labelledby="publications-title">
-      <div class="wrap">
-        <h2 id="publications-title">Selected publications</h2>
-        <ul class="publication-list">
-          <li id="mmradartwin">
-            <article class="publication" aria-labelledby="mmradartwin-title">
-              <figure class="paper-figure">
-                <a href="../../assets/papers/mmradartwin.webp" target="_blank" rel="noopener" aria-label="Open the figure for mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar in a new tab">
-                  <img src="../../assets/papers/mmradartwin.webp" alt="mmRadarTwin system overview connecting real-world capture, simulation and signal comparison." width="1200" height="519" loading="lazy" decoding="async">
-                </a>
-              </figure>
-              <div class="paper-details">
-                <h3 id="mmradartwin-title">mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar</h3>
-                <p class="paper-authors">Jianyi Zhou, Chenghao Zhang, Yanli Li, Dong Yuan</p>
-                <p class="paper-venue">arXiv preprint · 2026</p>
-                <p class="paper-description">mmRadarTwin connects real radar measurements with an Unreal Engine simulation through a common signal processing interface. It records the simulated propagation paths behind individual returns, allowing researchers to diagnose differences between measured and simulated responses and generate controlled data for indoor sensing.</p>
-                <div class="paper-actions">
-                  <a class="paper-action" href="https://arxiv.org/pdf/2607.28108">Paper</a>
-                  <a class="paper-action" href="https://arxiv.org/abs/2607.28108">Abstract</a>
-                  <details class="paper-citation">
-                    <summary class="paper-action">BibTeX</summary>
-                    <pre><code>@misc{zhou2026mmradartwin,
-  title = {{mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar}},
-  author = {Jianyi Zhou and Chenghao Zhang and Yanli Li and Dong Yuan},
-  year = {2026},
-  eprint = {2607.28108},
-  archivePrefix = {arXiv}
-}</code></pre>
-                  </details>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li id="posecompass">
-            <article class="publication" aria-labelledby="posecompass-title">
-              <figure class="paper-figure">
-                <a href="../../assets/papers/posecompass-fig2.webp" target="_blank" rel="noopener" aria-label="Open the figure for PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization in a new tab">
-                  <img src="../../assets/papers/posecompass-fig2.webp" alt="PoseCompass pipeline from candidate generation and value-based ranking to 3D Gaussian Splatting and pose-regressor fine-tuning." width="2160" height="1207" loading="lazy" decoding="async">
-                </a>
-              </figure>
-              <div class="paper-details">
-                <h3 id="posecompass-title">PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization</h3>
-                <p class="paper-authors">Yanan Zhou, Zhaoyan Qian, Yanli Li, Nan Yang, Zhongliang Guo, Dong Yuan</p>
-                <p class="paper-venue">arXiv preprint · 2026</p>
-                <p class="paper-description">PoseCompass ranks candidate camera viewpoints by localisation difficulty, novelty of coverage and rendering quality. It generates the selected views with 3D Gaussian Splatting and combines them with real images to fine-tune a pose regressor. The study evaluates whether a smaller, better chosen set of synthetic views can make localisation models faster to adapt.</p>
-                <div class="paper-actions">
-                  <a class="paper-action" href="https://arxiv.org/pdf/2605.12144">Paper</a>
-                  <a class="paper-action" href="https://arxiv.org/abs/2605.12144">Abstract</a>
-                  <details class="paper-citation">
-                    <summary class="paper-action">BibTeX</summary>
-                    <pre><code>@misc{zhou2026posecompass,
-  title = {{PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization}},
-  author = {Yanan Zhou and Zhaoyan Qian and Yanli Li and Nan Yang and Zhongliang Guo and Dong Yuan},
-  year = {2026},
-  eprint = {2605.12144},
-  archivePrefix = {arXiv}
-}</code></pre>
-                  </details>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li id="deepwisim">
-            <article class="publication" aria-labelledby="deepwisim-title">
-              <figure class="paper-figure">
-                <img src="../../assets/papers/deepwisim-fig1.jpg" alt="DeepWiSim architecture linking the Unreal Engine wireless simulator and a Python deep learning service over UDP." width="1023" height="446" loading="lazy" decoding="async">
-              </figure>
-              <div class="paper-details">
-                <h3 id="deepwisim-title">DeepWiSim: A Wireless Signal Simulator for Automatic Deep Learning</h3>
-                <p class="paper-authors">Zhongzheng Lai, Dong Yuan, Wei Bao, Yu Zhang, Bing Bing Zhou</p>
-                <p class="paper-venue">ACM SIGCOMM Posters and Demos · 2022</p>
-                <p class="paper-description">DeepWiSim uses ray tracing in Unreal Engine to produce wireless measurements from changing 3D scenes. A connected learning service consumes those measurements for model training and evaluation. The demonstration uses the workflow for trajectory forecasting.</p>
-                <div class="paper-actions">
-                  <a class="paper-action" href="https://doi.org/10.1145/3546037.3546049">Paper</a>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li id="random-padding">
-            <article class="publication" aria-labelledby="random-padding-title">
-              <figure class="paper-figure">
-                <img src="../../assets/papers/random-padding-fig2.webp" alt="Random padding patterns applied to successive convolution stages in the image classification network." width="1700" height="897" loading="lazy" decoding="async">
-              </figure>
-              <div class="paper-details">
-                <h3 id="random-padding-title">Random Padding Data Augmentation</h3>
-                <p class="paper-authors">Nan Yang, Laicheng Zhong, Fan Huang, Wei Bao, Dong Yuan</p>
-                <p class="paper-venue">AusDM 2023</p>
-                <p class="paper-description">This method varies the location of zero padding across feature-map boundaries during training. It reduces the position cues created by fixed padding and can be used alongside image augmentations for classification.</p>
-                <div class="paper-actions">
-                  <a class="paper-action" href="https://doi.org/10.1007/978-981-99-8696-5_1">Paper</a>
-                </div>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>IISys <span class="footer-university">The University of Sydney</span></p>
-      <a class="text-link" href="#top">Back to top <span class="arrow arrow-up" aria-hidden="true"></span></a>
-    </div>
-  </footer>
+<body>
+  <p><a id="destination" href="../#industrial-digital-twin">Industrial Digital Twin System on the Research page</a></p>
+  <script>
+    const fragment = location.hash.slice(1);
+    const paperIds = "mmradartwin posecompass deepwisim random-padding".split(" ");
+    const destination = document.getElementById("destination");
+    if (paperIds.includes(fragment.replace(/-title$/, ""))) destination.hash = fragment;
+    location.replace(destination.href);
+  </script>
 </body>
 </html>

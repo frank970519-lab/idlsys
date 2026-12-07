@@ -615,6 +615,29 @@ button { font: inherit; }
   text-decoration-color: currentColor;
 }
 
+#fl-survey header { container-type: inline-size; }
+
+.paper-title-with-subtitle {
+  display: block;
+  font-size: clamp(1rem, 6.7cqi, 1em);
+}
+
+.paper-subtitle {
+  display: block;
+  margin-top: .12rem;
+  font-size: clamp(.875rem, 5cqi, .95rem);
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+
+@container (max-width: 17rem) {
+  .paper-subtitle {
+    font-size: clamp(.8125rem, 5.6cqi, .875rem);
+    letter-spacing: -.032em;
+  }
+}
+
 .paper-description {
   max-width: 78ch;
   margin-top: .75rem;

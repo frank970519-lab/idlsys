@@ -992,7 +992,7 @@ button { font: inherit; }
 .member-profile .profile-affiliation {
   color: #5b4035;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.0625rem;
+  font-size: .9375rem;
   font-style: italic;
   line-height: 1.35;
 }

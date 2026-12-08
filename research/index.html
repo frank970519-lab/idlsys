@@ -175,14 +175,34 @@
         </header>
         <ul class="direction-papers" role="list" aria-label="Industrial Digital Twin System selected publications">
           <li id="mmradartwin">
-            <article class="research-paper" aria-labelledby="mmradartwin-title">
+            <article class="research-paper" aria-labelledby="mmradartwin-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Jianyi Zhou"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Chenghao Zhang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yanli Li"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Dong Yuan"></span>
               <header>
-                <p class="paper-venue">arXiv preprint · 2026</p>
-                <h3 id="mmradartwin-title"><a href="https://arxiv.org/pdf/2607.28108" target="_blank" rel="noopener">mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar</a></h3>
+                <p class="paper-venue">Preprint · <time itemprop="datePublished" datetime="2026-07-30">30 July 2026</time></p>
+                <h3 id="mmradartwin-title" itemprop="headline"><a href="https://arxiv.org/abs/2607.28108" target="_blank" rel="noopener">mmRadarTwin: A Measurement-Calibrated Signal-Level Digital Twin Platform for Indoor mmWave Radar</a></h3>
               </header>
               <p class="paper-description">mmRadarTwin connects real radar measurements with an Unreal Engine simulation through a common signal processing interface. It records the simulated propagation paths behind individual returns, allowing researchers to diagnose differences between measured and simulated responses and generate controlled data for indoor sensing.</p>
               <figure class="paper-figure">
                 <img src="../assets/papers/mmradartwin.webp" alt="mmRadarTwin system overview connecting real-world capture, simulation and signal comparison." width="1200" height="519" loading="lazy" decoding="async">
+              </figure>
+            </article>
+          </li>
+          <li id="vawss">
+            <article class="research-paper" aria-labelledby="vawss-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Chenghao Zhang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yu Zhang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Jianyi Zhou"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Dong Yuan"></span>
+              <header>
+                <p class="paper-venue"><abbr title="Companion of the ACM International Joint Conference on Pervasive and Ubiquitous Computing and the ACM International Symposium on Wearable Computing">UbiComp/ISWC</abbr> · <time itemprop="datePublished" datetime="2024-10-05">5 October 2024</time></p>
+                <h3 id="vawss-title" itemprop="headline"><a href="https://doi.org/10.1145/3675094.3677595" target="_blank" rel="noopener">VAWSS: Variational Autoencoder-Enhanced Wireless Sensing Simulator For WiFi Channel State Information</a></h3>
+              </header>
+              <p class="paper-description">VAWSS combines GPU ray tracing with a variational autoencoder to simulate changes in Wi-Fi channel state information. Field measurements let the researchers check how closely the simulator reproduces those changes.</p>
+              <figure class="paper-figure">
+                <img src="../assets/papers/vawss-overview.webp" alt="Method schematic comparing simulated Wi-Fi channel responses from VAWSS with responses measured in the field." width="1080" height="503" loading="lazy" decoding="async">
               </figure>
             </article>
           </li>
@@ -198,8 +218,6 @@
               </figure>
             </article>
           </li>
-          <!-- Selected paper 3: replace this reserved item with a publication. -->
-          <li hidden></li>
         </ul>
       </section>
 

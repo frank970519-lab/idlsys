@@ -515,16 +515,18 @@ button { font: inherit; }
 }
 .news-date { color: var(--ochre-hover); font-size: .86rem; font-weight: 700; }
 .publication-authors { display: inline-flex; align-items: center; }
-.publication-authors img {
+.publication-authors > * {
   width: 1.75rem;
   height: 1.75rem;
   border: 1.5px solid var(--paper);
   border-radius: 50%;
+  background-color: var(--surface);
+}
+.publication-authors img {
   object-fit: cover;
   object-position: center 25%;
-  background: var(--surface);
 }
-.publication-authors img + img { margin-inline-start: -.3125rem; }
+.publication-authors > * + * { margin-inline-start: -.3125rem; }
 .news-item h2, .news-item h3 {
   margin-bottom: .25rem;
   font-size: clamp(1.05rem, 1.8vw, 1.25rem);
@@ -871,6 +873,18 @@ button { font: inherit; }
 }
 
 .member-profile .portrait { object-position: center 25%; }
+
+.portrait-jianyi {
+  display: block;
+  background-image: url("assets/jianyi-zhou.webp");
+  background-repeat: no-repeat;
+  background-size: 188% auto;
+  background-position: 43% 32%;
+}
+.publication-authors .portrait-jianyi {
+  background-size: 345% auto;
+  background-position: 31% 26%;
+}
 
 .portrait-default {
   --avatar-background-top: #edf4ff;

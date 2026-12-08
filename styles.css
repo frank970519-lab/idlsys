@@ -161,19 +161,30 @@ button { font: inherit; }
   position: relative;
   align-self: end;
   justify-self: center;
-  width: min(calc(100% + 2 * var(--gutter)), 38rem);
-  aspect-ratio: 3;
+  width: min(calc(100% + 2 * var(--gutter)), 48rem);
+  aspect-ratio: 2.25;
   overflow: hidden;
 }
 
-.hero-visual {
-  /* Frame the ink between rows 85 and 485 of the 1200px-wide original. */
+.hero-skyline, .hero-visual {
   position: absolute;
-  top: -21.25%;
-  inset-inline-start: 0;
-  width: 100%;
+  width: 110%;
+  max-width: none;
   height: auto;
   mix-blend-mode: multiply;
+}
+
+.hero-skyline {
+  inset-inline-start: 1%;
+  top: -22%;
+  opacity: .68;
+  filter: blur(.35px);
+}
+
+.hero-visual {
+  inset-inline-start: -5%;
+  /* Align the drawing’s ground line, above its transparent lower margin, to the red rule. */
+  bottom: -17%;
 }
 
 .affiliation {
@@ -199,10 +210,10 @@ button { font: inherit; }
 @media (min-width: 48rem) {
   .hero-inner {
     min-height: clamp(18rem, 24vw, 22rem);
-    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.18fr);
   }
   .hero-copy { padding-block: clamp(1.9rem, 3.3vw, 3.1rem); }
-  .hero-art { justify-self: start; width: calc(100% + 2rem); }
+  .hero-art { justify-self: start; width: calc(100% + min(var(--gutter), 2.5rem)); }
   .hero h1 { font-size: clamp(2rem, 5.5cqi, 2.875rem); }
 }
 
@@ -547,6 +558,40 @@ button { font: inherit; }
 }
 
 .news-thumbnail img { width: 100%; height: 100%; object-fit: contain; }
+.news-thumbnail .journal-cover-outline {
+  width: auto;
+  max-width: 100%;
+  outline: 1px solid #000;
+}
+
+.icdm-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #263746;
+}
+.news-thumbnail .icdm-cover img {
+  /* The lower left of the supplied banner shows the city without lettering. */
+  position: absolute;
+  left: -9%;
+  bottom: 0;
+  width: 500%;
+  max-width: none;
+  height: auto;
+}
+.icdm-cover-label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: end;
+  padding: 7%;
+  background: linear-gradient(transparent 26%, rgb(18 29 43 / 88%));
+  color: white;
+  font-size: clamp(.78rem, 1.1vw, 1rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
 
 .keyword-cloud h2 { font-size: clamp(1.2rem, 2vw, 1.45rem); letter-spacing: -.028em; }
 .keyword-field { margin-top: .75rem; }
@@ -944,8 +989,22 @@ button { font: inherit; }
   font-size: clamp(1.12rem, 1.9vw, 1.38rem);
 }
 
+.member-profile .profile-affiliation {
+  color: #5b4035;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.0625rem;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.member-profile .profile-affiliation a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+
 .member-profile .profile-bio { margin-top: 0; }
-.member-profile .profile-affiliation + .profile-bio { margin-top: .45rem; }
+.member-profile .profile-affiliation + .profile-bio { margin-top: .6rem; }
 
 .contact-section { background: var(--warm-surface); }
 

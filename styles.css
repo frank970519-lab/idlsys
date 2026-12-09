@@ -824,6 +824,19 @@ button { font: inherit; }
   object-position: left top;
 }
 
+#ai-inference .paper-venue { text-align: left; }
+#ai-inference .paper-venue time { white-space: nowrap; }
+#ai-inference .paper-figure img { max-height: none; }
+
+#fixgen .paper-figure img,
+#drs .paper-figure img { aspect-ratio: auto 1000 / 520; }
+
+#agentserve .paper-figure img {
+  width: min(92%, 28rem);
+  aspect-ratio: auto 1175 / 576;
+  margin-inline: auto;
+}
+
 .paper-credit {
   margin-top: .3rem;
   color: var(--muted);

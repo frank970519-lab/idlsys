@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=campus-publications-2025">
+  <link rel="stylesheet" href="../styles.css?v=inference-papers-2026">
   <script defer src="../site.js"></script>
 </head>
 <body id="top">
@@ -127,7 +127,7 @@
           <li id="agentserve">
             <article class="research-paper" aria-labelledby="agentserve-title">
               <header>
-                <p class="paper-venue">IEEE Transactions on Computers · 2026</p>
+                <p class="paper-venue">IEEE Transactions on Computers · <time datetime="2026-10">October 2026</time></p>
                 <h3 id="agentserve-title"><a href="https://doi.org/10.1109/TC.2026.3745924" target="_blank" rel="noopener">AgentServe: Algorithm-System Co-Design for Efficient Agentic AI Serving on a Consumer-Grade GPU</a></h3>
               </header>
               <p class="paper-description">AgentServe runs concurrent language-model agents on a single consumer GPU. It schedules prompt processing separately from token generation and reserves GPU resources for latency-sensitive decoding. The design aims to keep token delivery responsive while several agents share the same hardware.</p>
@@ -136,32 +136,27 @@
               </figure>
             </article>
           </li>
-          <li id="duoserve">
-            <article class="research-paper" aria-labelledby="duoserve-title">
+          <li id="fixgen">
+            <article class="research-paper" aria-labelledby="fixgen-title">
               <header>
-                <p class="paper-venue">arXiv preprint, revised · 2026</p>
-                <h3 id="duoserve-title"><a href="https://arxiv.org/pdf/2509.07379v2" target="_blank" rel="noopener">DuoServe-MoE: Dual-Phase Expert Prefetch and Caching for LLM Inference QoS Assurance</a></h3>
+                <p class="paper-venue">IEEE Transactions on Computers · <time datetime="2026-03">March 2026</time></p>
+                <h3 id="fixgen-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=UU0veX4AAAAJ&amp;sortby=pubdate&amp;citation_for_view=UU0veX4AAAAJ:v_xunPV0uK0C" target="_blank" rel="noopener">A Hybrid Online and Offline Requests Inference Serving System for LLM in Private Computer Environment</a></h3>
               </header>
-              <p class="paper-description">DuoServe-MoE uses different expert-loading strategies for the two phases of language-model inference. During prompt processing it overlaps weight transfers with computation. During token generation it predicts which experts will be needed next so it can load them ahead of time within a limited GPU memory budget.</p>
-              <figure class="paper-figure">
-                <img src="../assets/papers/duoserve.webp" alt="DuoServe-MoE system overview showing separate prefill and decode scheduling paths." width="1000" height="669" loading="lazy" decoding="async">
+              <p class="paper-description">FixGen serves interactive requests and offline jobs on one GPU. Its router combines prompt processing and token generation in the same batch. A fixed memory pool reduces transfers of model weights, keeping interactive requests responsive while sustaining offline throughput.</p>
+              <figure class="paper-figure" data-source="https://doi.org/10.1109/TC.2025.3643296">
+                <img src="../assets/papers/fixgen-method.png" alt="IISys schematic of FixGen. The router batches online and offline requests for one GPU, while FixPool manages the model weights." width="1000" height="520" loading="lazy" decoding="async">
               </figure>
             </article>
           </li>
-          <li id="horizonserve">
-            <article class="research-paper" aria-labelledby="horizonserve-title">
+          <li id="drs">
+            <article class="research-paper" aria-labelledby="drs-title">
               <header>
-                <p class="paper-venue">arXiv preprint · 2026</p>
-                <h3 id="horizonserve-title"><a href="https://arxiv.org/abs/2608.01785" target="_blank" rel="noopener">HorizonServe: Coordinating Request Scheduling with GPU Sharing for Omni-Model Serving</a></h3>
+                <p class="paper-venue"><abbr title="IEEE Transactions on Parallel and Distributed Systems">IEEE TPDS</abbr> · <time datetime="2026-01">January 2026</time></p>
+                <h3 id="drs-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=UU0veX4AAAAJ&amp;cstart=20&amp;pagesize=80&amp;sortby=pubdate&amp;citation_for_view=UU0veX4AAAAJ:oAywNP-vUhwC" target="_blank" rel="noopener">Joint Optimization of Resource Allocation and Request Batching for Multi-Tenant Inference Serving on GPU</a></h3>
               </header>
-              <p class="paper-description">Text, speech and image requests can share an initial model stage and then take different paths. HorizonServe coordinates admission to the shared stage and GPU allocation across stages so requests with different response-time targets can run on one GPU.</p>
-              <figure class="paper-figure">
-                <img src="../assets/papers/horizonserve-fig5.png" alt="HorizonServe system overview showing the request profiler, joint scheduler and GPU runtime with feedback from downstream stages." width="2417" height="1253" loading="lazy" decoding="async">
-                <figcaption class="paper-credit" itemscope itemtype="https://schema.org/ImageObject">
-                  <meta itemprop="url" content="https://arxiv.org/abs/2608.01785">
-                  <meta itemprop="license" content="https://creativecommons.org/licenses/by-nc-nd/4.0/">
-                  Fig. 5 · Zhang and Yuan, arXiv 2026 · CC BY-NC-ND 4.0
-                </figcaption>
+              <p class="paper-description">When several tenants share a GPU, giving one tenant more compute changes how long others wait. The DRS scheduler learns to adjust each tenant’s GPU share and request batch size together, reducing both individual job completion times and the time to finish the full workload.</p>
+              <figure class="paper-figure" data-source="https://doi.org/10.1109/TPDS.2025.3627574">
+                <img src="../assets/papers/drs-method.png" alt="IISys schematic of DRS. The scheduler observes tenant workloads and jointly adjusts GPU share and request batch size." width="1000" height="520" loading="lazy" decoding="async">
               </figure>
             </article>
           </li>

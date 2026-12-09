@@ -829,7 +829,10 @@ button { font: inherit; }
 #ai-inference .paper-figure img { max-height: none; }
 
 #fixgen .paper-figure img,
-#drs .paper-figure img { aspect-ratio: auto 1000 / 520; }
+#drs .paper-figure img { width: min(100%, 550px); margin-inline: auto; }
+
+#fixgen .paper-figure img { aspect-ratio: auto 550 / 317; }
+#drs .paper-figure img { aspect-ratio: auto 550 / 314; }
 
 #agentserve .paper-figure img {
   width: min(92%, 28rem);

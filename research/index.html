@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=inference-papers-2026">
+  <link rel="stylesheet" href="../styles.css?v=inference-figures-2026">
   <script defer src="../site.js"></script>
 </head>
 <body id="top">
@@ -144,7 +144,7 @@
               </header>
               <p class="paper-description">FixGen serves interactive requests and offline jobs on one GPU. Its router combines prompt processing and token generation in the same batch. A fixed memory pool reduces transfers of model weights, keeping interactive requests responsive while sustaining offline throughput.</p>
               <figure class="paper-figure" data-source="https://doi.org/10.1109/TC.2025.3643296">
-                <img src="../assets/papers/fixgen-method.png" alt="IISys schematic of FixGen. The router batches online and offline requests for one GPU, while FixPool manages the model weights." width="1000" height="520" loading="lazy" decoding="async">
+                <img src="../assets/papers/fixgen-structure.webp" alt="FixGen architecture showing data flow between FixPool’s RAM, disk and GPU memory and the inference process, from the request pool through batching to completed requests." width="550" height="317" loading="lazy" decoding="async">
               </figure>
             </article>
           </li>
@@ -156,7 +156,7 @@
               </header>
               <p class="paper-description">When several tenants share a GPU, giving one tenant more compute changes how long others wait. The DRS scheduler learns to adjust each tenant’s GPU share and request batch size together, reducing both individual job completion times and the time to finish the full workload.</p>
               <figure class="paper-figure" data-source="https://doi.org/10.1109/TPDS.2025.3627574">
-                <img src="../assets/papers/drs-method.png" alt="IISys schematic of DRS. The scheduler observes tenant workloads and jointly adjusts GPU share and request batch size." width="1000" height="520" loading="lazy" decoding="async">
+                <img src="../assets/papers/drs-architecture.webp" alt="DRS architecture showing how the CPU batches tenant requests and a DDPG partition controller reallocates GPU resources among voice, text and image models." width="550" height="314" loading="lazy" decoding="async">
               </figure>
             </article>
           </li>

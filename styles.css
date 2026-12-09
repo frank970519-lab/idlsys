@@ -194,10 +194,10 @@ button { font: inherit; }
 
 .hero h1 {
   font-family: "DM Sans", Arial, sans-serif;
-  font-size: clamp(2rem, 5.3vw, 2.875rem);
+  font-size: min(2.875rem, 5.6cqi);
   line-height: 1.1;
   letter-spacing: -.045em;
-  text-wrap: balance;
+  white-space: nowrap;
 }
 
 .hero-intro {
@@ -210,11 +210,10 @@ button { font: inherit; }
 @media (min-width: 48rem) {
   .hero-inner {
     min-height: clamp(18rem, 24vw, 22rem);
-    grid-template-columns: minmax(0, .9fr) minmax(0, 1.18fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
   }
   .hero-copy { padding-block: clamp(1.9rem, 3.3vw, 3.1rem); }
   .hero-art { justify-self: start; width: calc(100% + min(var(--gutter), 2.5rem)); }
-  .hero h1 { font-size: clamp(2rem, 5.5cqi, 2.875rem); }
 }
 
 .hero-actions {

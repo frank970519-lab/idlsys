@@ -736,11 +736,22 @@ button { font: inherit; }
 .research-index a:hover { color: var(--ink); }
 
 .research-direction {
-  padding-block: clamp(1.9rem, 4vw, 3.4rem);
+  padding-block: clamp(2.75rem, 5vw, 4rem);
 }
 
 .research-direction + .research-direction {
+  position: relative;
   border-top: 1px solid var(--line);
+}
+
+.research-direction + .research-direction::before {
+  content: "";
+  position: absolute;
+  inset-block-start: -1px;
+  inset-inline-start: 0;
+  width: clamp(2rem, 3.2vw, 3rem);
+  height: 3px;
+  background: var(--ochre);
 }
 
 .direction-intro h2 {
@@ -751,15 +762,15 @@ button { font: inherit; }
 
 .direction-intro p {
   max-width: 75ch;
-  margin-top: .55rem;
+  margin-top: clamp(.75rem, 1vw, .9rem);
   color: var(--muted);
 }
 
 .direction-papers {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: clamp(.8rem, 1.5vw, 1.3rem);
-  margin: 1.35rem 0 0;
+  gap: clamp(1.5rem, 2.6vw, 2rem) clamp(.8rem, 1.5vw, 1.3rem);
+  margin: clamp(1.5rem, 3vw, 2.5rem) 0 0;
   padding: 0;
   list-style: none;
 }
@@ -772,14 +783,14 @@ button { font: inherit; }
   flex-direction: column;
   width: 100%;
   min-width: 0;
-  padding: clamp(1rem, 1.65vw, 1.45rem);
+  padding: clamp(1.3rem, 2.3vw, 1.9rem) clamp(1rem, 1.65vw, 1.45rem);
   border: 1px solid var(--line);
   background: var(--paper);
   text-align: justify;
 }
 
 .paper-venue {
-  margin-bottom: .45rem;
+  margin-bottom: .55rem;
   color: var(--ochre-hover);
   font-size: .9rem;
   font-weight: 600;
@@ -835,7 +846,7 @@ button { font: inherit; }
 
 .paper-description {
   max-width: 78ch;
-  margin-top: .75rem;
+  margin-top: clamp(1rem, 1.45vw, 1.25rem);
   line-height: 1.55;
   hyphens: auto;
   text-wrap: pretty;
@@ -843,7 +854,7 @@ button { font: inherit; }
 
 .paper-figure {
   max-width: 42rem;
-  margin-top: .9rem;
+  margin-top: clamp(1.25rem, 2vw, 1.75rem);
 }
 
 .paper-figure img {
@@ -892,10 +903,6 @@ button { font: inherit; }
   }
 
   .paper-figure img { aspect-ratio: 16 / 10; }
-}
-
-@media (max-width: 46rem) {
-  .direction-papers { margin-top: 1rem; }
 }
 
 @media (max-width: 22rem) {

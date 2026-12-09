@@ -169,6 +169,14 @@
           <p>We calibrate digital twins with physical measurements and scene geometry. The resulting simulations let us repeat sensing experiments, trace how signals travel and generate training data under controlled conditions.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Industrial Digital Twin System selected publications">
+          <li id="aaai-2027-ubbkzscljz">
+            <article class="research-paper" aria-labelledby="aaai-2027-ubbkzscljz-title">
+              <header>
+                <p class="paper-venue"><abbr title="Forty-First AAAI Conference on Artificial Intelligence">AAAI 2027</abbr> · Accepted</p>
+                <h3 id="aaai-2027-ubbkzscljz-title"><a href="https://openreview.net/forum?id=UBBKZSCLJZ" target="_blank" rel="noopener">View paper on OpenReview</a></h3>
+              </header>
+            </article>
+          </li>
           <li id="mmradartwin">
             <article class="research-paper" aria-labelledby="mmradartwin-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
               <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Jianyi Zhou"></span>
@@ -185,31 +193,20 @@
               </figure>
             </article>
           </li>
-          <li id="vawss">
-            <article class="research-paper" aria-labelledby="vawss-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
-              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Chenghao Zhang"></span>
-              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yu Zhang"></span>
-              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Jianyi Zhou"></span>
+          <li id="wirelessdt">
+            <article class="research-paper" aria-labelledby="wirelessdt-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Zhongzheng Lai"></span>
               <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Dong Yuan"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Huaming Chen"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yu Zhang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Wei Bao"></span>
               <header>
-                <p class="paper-venue"><abbr title="Companion of the ACM International Joint Conference on Pervasive and Ubiquitous Computing and the ACM International Symposium on Wearable Computing">UbiComp/ISWC</abbr> · <time itemprop="datePublished" datetime="2024-10-05">5 October 2024</time></p>
-                <h3 id="vawss-title" itemprop="headline"><a href="https://doi.org/10.1145/3675094.3677595" target="_blank" rel="noopener">VAWSS: Variational Autoencoder-Enhanced Wireless Sensing Simulator For WiFi Channel State Information</a></h3>
+                <p class="paper-venue"><abbr title="IEEE/ACM International Conference on Software Engineering, Companion Proceedings">ICSE Companion</abbr> · <time itemprop="datePublished" datetime="2023-05">May 2023</time></p>
+                <h3 id="wirelessdt-title" itemprop="headline"><a href="https://ieeexplore.ieee.org/abstract/document/10172553/" target="_blank" rel="noopener">WirelessDT: A Digital Twin Platform for Real-Time Evaluation of Wireless Software Applications</a></h3>
               </header>
-              <p class="paper-description">VAWSS combines GPU ray tracing with a variational autoencoder to simulate changes in Wi-Fi channel state information. Field measurements let the researchers check how closely the simulator reproduces those changes.</p>
-              <figure class="paper-figure">
-                <img src="../assets/papers/vawss-overview.webp" alt="Method schematic comparing simulated Wi-Fi channel responses from VAWSS with responses measured in the field." width="1080" height="503" loading="lazy" decoding="async">
-              </figure>
-            </article>
-          </li>
-          <li id="deepwisim">
-            <article class="research-paper" aria-labelledby="deepwisim-title">
-              <header>
-                <p class="paper-venue">ACM SIGCOMM Posters and Demos · 2022</p>
-                <h3 id="deepwisim-title"><a href="https://doi.org/10.1145/3546037.3546049" target="_blank" rel="noopener">DeepWiSim: A Wireless Signal Simulator for Automatic Deep Learning</a></h3>
-              </header>
-              <p class="paper-description">DeepWiSim uses ray tracing in Unreal Engine to produce wireless measurements from changing 3D scenes. A connected learning service consumes those measurements for model training and evaluation. The demonstration uses the workflow for trajectory forecasting.</p>
-              <figure class="paper-figure">
-                <img src="../assets/papers/deepwisim-fig1.jpg" alt="DeepWiSim architecture linking the Unreal Engine wireless simulator and a Python deep learning service over UDP." width="1023" height="446" loading="lazy" decoding="async">
+              <p class="paper-description">WirelessDT uses real-time ray tracing to simulate how radio signals propagate indoors. The authors use those signals to test two ways of estimating a mobile receiver’s position, one based on Kalman-filtered trilateration and the other on a recurrent neural network.</p>
+              <figure class="paper-figure" data-source="https://github.com/codelzz/WirelessDT">
+                <img src="../assets/papers/wirelessdt-workflow.webp" alt="Schematic of the WirelessDT demonstration. Direct and reflected radio paths in a digital twin supply signal measurements to two indoor localisation methods." width="1000" height="538" loading="lazy" decoding="async">
               </figure>
             </article>
           </li>

@@ -497,7 +497,7 @@ button { font: inherit; }
 
 .news-feed .news-list { margin-top: 0; }
 
-.publication-year + .publication-year { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.publication-year:not([hidden]) ~ .publication-year:not([hidden]) { margin-top: clamp(2.5rem, 5vw, 4rem); }
 .publication-year > h2 {
   margin-bottom: .7rem;
   font-size: clamp(1.65rem, 2.8vw, 2.15rem);
@@ -536,6 +536,36 @@ button { font: inherit; }
   object-position: center 25%;
 }
 .publication-authors > * + * { margin-inline-start: -.3125rem; }
+
+.publication-card { position: relative; }
+.publication-paper-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.publication-authors .publication-author-button {
+  position: relative;
+  z-index: 1;
+  width: 1.875rem;
+  height: 1.875rem;
+  padding: 0;
+  cursor: pointer;
+}
+.publication-author-button > * {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+.publication-author-button:is(:hover, :focus-visible, [aria-pressed="true"]) {
+  outline: 2px solid var(--ochre);
+  outline-offset: 1px;
+}
+.publication-authors .publication-author-button:is(:hover, :focus-visible) { z-index: 2; }
+
+@media (pointer: coarse) {
+  .publication-authors .publication-author-button { width: 2.125rem; height: 2.125rem; }
+}
 .news-item h2, .news-item h3 {
   margin-bottom: .25rem;
   font-size: clamp(1.05rem, 1.8vw, 1.25rem);

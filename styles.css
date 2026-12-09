@@ -890,12 +890,6 @@ button { font: inherit; }
   margin-inline: auto;
 }
 
-.paper-credit {
-  margin-top: .3rem;
-  color: var(--muted);
-  font-size: .8125rem;
-}
-
 @media (min-width: 64rem) {
   .direction-papers { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
 

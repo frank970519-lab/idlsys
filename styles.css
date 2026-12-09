@@ -717,6 +717,8 @@ button { font: inherit; }
 
 .page-intro { max-width: 78ch; margin-top: .6rem; color: var(--muted); }
 
+.research-banner { border-bottom: 0; }
+
 .research-index {
   display: flex;
   flex-wrap: wrap;
@@ -735,32 +737,40 @@ button { font: inherit; }
 .research-index a { padding-block: .2rem; }
 .research-index a:hover { color: var(--ink); }
 
+.research-directory { counter-reset: research-direction; }
+
 .research-direction {
+  counter-increment: research-direction;
   padding-block: clamp(2.75rem, 5vw, 4rem);
 }
 
-.research-direction + .research-direction {
-  position: relative;
-  border-top: 1px solid var(--line);
+.direction-intro {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: clamp(.625rem, 1vw, 1rem);
 }
 
-.research-direction + .research-direction::before {
-  content: "";
-  position: absolute;
-  inset-block-start: -1px;
-  inset-inline-start: 0;
-  width: clamp(2rem, 3.2vw, 3rem);
-  height: 3px;
-  background: var(--ochre);
+.direction-intro::before {
+  content: counter(research-direction, decimal-leading-zero);
+  content: counter(research-direction, decimal-leading-zero) / "";
+  inline-size: 2.25ch;
+  color: var(--muted);
+  font-size: clamp(.875rem, 1.4vw, 1.15rem);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 1;
 }
 
 .direction-intro h2 {
   font-size: clamp(1.55rem, 2.7vw, 2.45rem);
   line-height: 1.15;
   letter-spacing: -.035em;
+  text-wrap: balance;
 }
 
 .direction-intro p {
+  grid-column: 1 / -1;
   max-width: 75ch;
   margin-top: clamp(.75rem, 1vw, .9rem);
   color: var(--muted);

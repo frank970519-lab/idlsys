@@ -178,7 +178,6 @@ button { font: inherit; }
   inset-inline-start: 1%;
   top: -22%;
   opacity: .68;
-  filter: blur(.35px);
 }
 
 .hero-visual {

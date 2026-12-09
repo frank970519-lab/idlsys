@@ -237,10 +237,31 @@
           <p>Sensors help robots navigate as conditions change.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Robust Robotic System selected publications">
+          <li id="motionserve">
+            <article class="research-paper" aria-labelledby="motionserve-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Zikang Wen"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yuning Zhang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Dong Yuan"></span>
+              <link itemprop="sameAs" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=UU0veX4AAAAJ&amp;sortby=pubdate&amp;citation_for_view=UU0veX4AAAAJ:cdwqcPQS8ssC">
+              <header>
+                <p class="paper-venue">Preprint · <time itemprop="datePublished" datetime="2026-11-23">23 November 2026</time></p>
+                <h3 id="motionserve-title" itemprop="headline"><a href="https://arxiv.org/abs/2611.30083" target="_blank" rel="noopener">MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack</a></h3>
+              </header>
+              <p class="paper-description">MotionServe takes new observations while robots execute queued actions. It batches inference requests on a shared GPU according to how long each robot can keep moving, reducing stalls.</p>
+              <figure class="paper-figure">
+                <img src="../assets/papers/motionserve-execution-slack.webp" alt="Timelines for three robots sharing a GPU. Immediate batching stalls robot B. Scheduling by the time each robot has left lets B go first and all three meet their deadlines." width="1190" height="843" loading="lazy" decoding="async">
+                <figcaption class="paper-credit" itemscope itemtype="https://schema.org/ImageObject">
+                  <meta itemprop="url" content="https://arxiv.org/abs/2611.30083">
+                  <meta itemprop="license" content="https://creativecommons.org/licenses/by/4.0/">
+                  Fig. 2 · Wen et al. · CC BY 4.0
+                </figcaption>
+              </figure>
+            </article>
+          </li>
           <li id="wa-specdec">
             <article class="research-paper" aria-labelledby="wa-specdec-title">
               <header>
-                <p class="paper-venue">arXiv preprint · 2026</p>
+                <p class="paper-venue">Preprint · <time datetime="2026-08-09">9 August 2026</time></p>
                 <h3 id="wa-specdec-title"><a href="https://arxiv.org/abs/2608.08725" target="_blank" rel="noopener">WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models</a></h3>
               </header>
               <p class="paper-description">WA-SpecDec adds scene information to the visual embeddings before initial model processing. The draft and target models share the resulting visual context when proposing and verifying action tokens for robot control.</p>
@@ -249,7 +270,7 @@
                 <figcaption class="paper-credit" itemscope itemtype="https://schema.org/ImageObject">
                   <meta itemprop="url" content="https://arxiv.org/abs/2608.08725">
                   <meta itemprop="license" content="https://creativecommons.org/licenses/by/4.0/">
-                  Fig. 2 · Wen et al., arXiv 2026 · CC BY 4.0
+                  Fig. 2 · Wen et al. · CC BY 4.0
                 </figcaption>
               </figure>
             </article>
@@ -257,8 +278,8 @@
           <li id="posecompass">
             <article class="research-paper" aria-labelledby="posecompass-title">
               <header>
-                <p class="paper-venue">arXiv preprint · 2026</p>
-                <h3 id="posecompass-title"><a href="https://arxiv.org/pdf/2605.12144" target="_blank" rel="noopener">PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization</a></h3>
+                <p class="paper-venue"><abbr title="IEEE International Conference on Multimedia and Expo">ICME</abbr> <time datetime="2026-07" title="July 2026">2026</time></p>
+                <h3 id="posecompass-title"><a href="https://doi.org/10.1109/ICME66108.2026.11791690" target="_blank" rel="noopener">PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization</a></h3>
               </header>
               <p class="paper-description">PoseCompass ranks candidate camera viewpoints by localisation difficulty, novelty of coverage and rendering quality. It generates the selected views with 3D Gaussian Splatting and combines them with real images to fine-tune a pose regressor. The study evaluates whether a smaller, better chosen set of synthetic views can make localisation models faster to adapt.</p>
               <figure class="paper-figure">
@@ -266,8 +287,6 @@
               </figure>
             </article>
           </li>
-          <!-- Selected paper 3: replace this reserved item with a publication. -->
-          <li hidden></li>
         </ul>
       </section>
 

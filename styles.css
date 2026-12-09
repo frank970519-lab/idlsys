@@ -769,6 +769,12 @@ button { font: inherit; }
   text-wrap: balance;
 }
 
+.direction-intro #data-title { white-space: nowrap; }
+
+@media (max-width: 27rem) {
+  .direction-intro #data-title { font-size: min(1.55rem, calc(7.25vw - .4rem)); }
+}
+
 .direction-intro p {
   grid-column: 1 / -1;
   max-width: 75ch;

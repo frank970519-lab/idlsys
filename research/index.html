@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=research-heading-numbers">
+  <link rel="stylesheet" href="../styles.css?v=industrial-heading">
   <script defer src="../site.js"></script>
 </head>
 <body id="top">
@@ -65,7 +65,7 @@
       <section class="research-direction" id="distributed-learning" aria-labelledby="training-title">
         <header class="direction-intro" id="training">
           <h2 id="training-title">Distributed Learning System</h2>
-          <p>Many devices and organisations hold data they cannot pool. We study how they can train models together, route updates between peers, and cope with differences in their local data.</p>
+          <p>Devices train a shared model without pooling their data.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Distributed Learning System selected publications">
           <li id="distributed-ssl-robustness">
@@ -121,7 +121,7 @@
       <section class="research-direction" id="ai-inference" aria-labelledby="inference-title">
         <header class="direction-intro" id="inference">
           <h2 id="inference-title">Efficient AI Inference System</h2>
-          <p>When AI models share a GPU, prompt processing and token generation compete for memory and compute. We study how scheduling, caching and resource allocation can keep inference responsive on shared and edge hardware.</p>
+          <p>We schedule GPU time to cut inference delays.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Efficient AI Inference System selected publications">
           <li id="agentserve">
@@ -165,16 +165,34 @@
 
       <section class="research-direction" id="industrial-digital-twin" aria-labelledby="data-title">
         <header class="direction-intro" id="data">
-          <h2 id="data-title">Industrial<br> Digital Twin System</h2>
-          <p>We calibrate digital twins with physical measurements and scene geometry. The resulting simulations let us repeat sensing experiments, trace how signals travel and generate training data under controlled conditions.</p>
+          <h2 id="data-title">Industrial Digital Twin System</h2>
+          <p>We use sensor data to model Wi-Fi and radar signals.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Industrial Digital Twin System selected publications">
           <li id="aaai-2027-ubbkzscljz">
-            <article class="research-paper" aria-labelledby="aaai-2027-ubbkzscljz-title">
+            <article class="research-paper" aria-labelledby="aaai-2027-ubbkzscljz-title" itemscope itemtype="https://schema.org/ScholarlyArticle">
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Xuanyu Chen"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Chenghao Zhang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yanli Li"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yuchen Ren"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Wei Guo"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Yinxiang Xiong"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Jianyi Zhou"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Zao Zhang"></span>
+              <span hidden itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Dong Yuan"></span>
               <header>
                 <p class="paper-venue"><abbr title="Forty-First AAAI Conference on Artificial Intelligence">AAAI 2027</abbr> · Accepted</p>
-                <h3 id="aaai-2027-ubbkzscljz-title"><a href="https://openreview.net/forum?id=UBBKZSCLJZ" target="_blank" rel="noopener">View paper on OpenReview</a></h3>
+                <h3 id="aaai-2027-ubbkzscljz-title" itemprop="headline"><a href="https://openreview.net/forum?id=UBBKZSCLJZ" target="_blank" rel="noopener">WiMoGen: Physics-Informed Wireless Signal Generation for Human Motion Perception</a></h3>
               </header>
+              <p class="paper-description">WiMoGen combines ray tracing and a diffusion model to generate Wi-Fi channel state information from a 3D scene and a sequence of human poses. The synthetic signals help train posture recognition models when few real recordings are available.</p>
+              <figure class="paper-figure">
+                <img src="../assets/papers/wimogen-motion-csi.webp" alt="A sequence of human poses beside heatmaps of the real and imaginary components of the Wi-Fi signals generated for those poses." width="1076" height="389" loading="lazy" decoding="async">
+                <figcaption class="paper-credit" itemscope itemtype="https://schema.org/ImageObject">
+                  <meta itemprop="url" content="https://openreview.net/forum?id=UBBKZSCLJZ">
+                  <meta itemprop="license" content="https://creativecommons.org/licenses/by/4.0/">
+                  Fig. 2 · Chen et al. · CC BY 4.0
+                </figcaption>
+              </figure>
             </article>
           </li>
           <li id="mmradartwin">
@@ -216,7 +234,7 @@
       <section class="research-direction" id="robust-robotics" aria-labelledby="robotics-title">
         <header class="direction-intro" id="robotics">
           <h2 id="robotics-title">Robust Robotic System</h2>
-          <p>Robots need to locate themselves and choose actions as their surroundings change. We study how camera observations and other sensor feedback can improve localisation and guide robot control.</p>
+          <p>Sensors help robots navigate as conditions change.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Robust Robotic System selected publications">
           <li id="wa-specdec">
@@ -256,7 +274,7 @@
       <section class="research-direction" id="secure-iot-blockchain" aria-labelledby="iot-blockchain-title">
         <header class="direction-intro" id="iot-blockchain">
           <h2 id="iot-blockchain-title">Secure IoT Blockchain System</h2>
-          <p>We study how connected devices can share information while protecting the observations they collect. Our work includes privacy-preserving learning on IoT devices and the use of blockchain records to trace data and verify its integrity.</p>
+          <p>Devices learn locally and use blockchain to verify records.</p>
         </header>
         <ul class="direction-papers" role="list" aria-label="Secure IoT Blockchain System selected publications">
           <li id="doml">
